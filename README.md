@@ -8,6 +8,8 @@ Open [Nightpane-1.4.1.apk](Nightpane-1.4.1.apk) from the project root on your An
 
 The SHA-256 checksum of the release-signed APK (version code 17) is `cb20a0f69410e36c8cdc842c3dc104e9c97189744af4834c1adb710d62297144`.
 
+**VirusTotal pending.**
+
 If you prefer to inspect the code and compile your own APK, follow [Build from source](#build-from-source).
 
 ## Single app
