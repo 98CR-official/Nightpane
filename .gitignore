@@ -1,0 +1,9 @@
+/.build/
+*.apk
+!/Nightpane-1.4.1.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+/Nightpane-source-*.zip
