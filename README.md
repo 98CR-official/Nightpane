@@ -6,9 +6,15 @@ Nightpane gives one Android app a dark view using live color inversion. Drag the
 
 Open [Nightpane-1.4.1.apk](Nightpane-1.4.1.apk) from the project root on your Android device. If prompted, allow that browser or file manager to install the app. The release APK includes an Android signing lineage to support updating an earlier Nightpane installation. [Android’s website installation guide](https://developer.android.com/distribute/marketing-tools/alternative-distribution#user-opt-in)
 
-The SHA-256 checksum of the release-signed APK (version code 17) is `cb20a0f69410e36c8cdc842c3dc104e9c97189744af4834c1adb710d62297144`.
+### Verify the download
 
-**VirusTotal pending.**
+SHA-256 for the release-signed Nightpane 1.4.1 APK (version code 17)
+
+```text
+cb20a0f69410e36c8cdc842c3dc104e9c97189744af4834c1adb710d62297144
+```
+
+**VirusTotal scan (November 29, 2026).** [0 of 65 security vendors flagged this APK](https://www.virustotal.com/gui/file/cb20a0f69410e36c8cdc842c3dc104e9c97189744af4834c1adb710d62297144).
 
 If you prefer to inspect the code and compile your own APK, follow [Build from source](#build-from-source).
 
