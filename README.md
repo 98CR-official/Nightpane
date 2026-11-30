@@ -2,9 +2,14 @@
 
 Nightpane gives one Android app a dark view using live color inversion. Drag the preview divider in Nightpane to compare the original and filtered scene.
 
+> [!IMPORTANT]
+> Google Play Protect displayed a harmful-app warning for an earlier test-signed build of Nightpane 1.4.1. The download below uses Nightpane’s release signing key. If Play Protect blocks this build on your phone, wait for a review outcome before installing it.
+
 ## Install
 
-Open [Nightpane-1.4.1.apk](Nightpane-1.4.1.apk) from the project root on your Android device. If prompted, allow that browser or file manager to install the app. This APK uses the Nightpane 1.4 test signing key and can update that installation. [Android’s website installation guide](https://developer.android.com/distribute/marketing-tools/alternative-distribution#user-opt-in)
+Open [Nightpane-1.4.1.apk](Nightpane-1.4.1.apk) from the project root on your Android device. If prompted, allow that browser or file manager to install the app. The release APK includes an Android signing lineage to support updating an earlier Nightpane installation. [Android’s website installation guide](https://developer.android.com/distribute/marketing-tools/alternative-distribution#user-opt-in)
+
+The SHA-256 checksum of the release-signed APK (version code 17) is `cb20a0f69410e36c8cdc842c3dc104e9c97189744af4834c1adb710d62297144`.
 
 ## Single app
 
@@ -33,6 +38,8 @@ Android inverts all colors in this mode, including photos and videos. An existin
 On Windows, use JDK 17 or newer on `PATH`, Android SDK Platform 36, and Android SDK Build Tools 36.1.0. Run `.\build.ps1` from this directory. Pass `-AndroidSdk` if your SDK lives outside the default location.
 
 The script creates `Nightpane-local.apk` for testing and generates a local signing key in `.build\debug.jks` on the first build. Android requires a compatible signing key to install an update over an existing version. [Android app signing](https://developer.android.com/studio/publish/app-signing)
+
+Release maintainers can pass `-ReleaseKeystore` and `-SigningLineage` to build using the existing release key and its Android upgrade lineage. The script prompts for the keystore password.
 
 The Android package ID and stored Quick Settings component retain their original identifiers so existing installations can be updated.
 
